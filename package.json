@@ -1,0 +1,42 @@
+{
+  "name": "safewallet",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand",
+    "test:e2e:maestro": "maestro test .maestro"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.0.4",
+    "@react-native-async-storage/async-storage": "2.1.0",
+    "expo": "~52.0.0",
+    "expo-local-authentication": "~15.0.2",
+    "expo-router": "~4.0.17",
+    "expo-secure-store": "~14.0.1",
+    "expo-splash-screen": "~0.29.18",
+    "expo-status-bar": "~2.0.1",
+    "expo-screen-capture": "~7.0.1",
+    "expo-device": "~7.0.1",
+    "expo-constants": "~17.0.3",
+    "react": "18.3.1",
+    "react-native": "0.76.5",
+    "zustand": "^5.0.3",
+    "zod": "^3.24.1",
+    "expo-crypto": "~14.0.2"
+  },
+  "devDependencies": {
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^12.9.0",
+    "@types/jest": "^29.5.14",
+    "@types/react": "~18.3.12",
+    "jest": "^29.7.0",
+    "jest-expo": "~52.0.2",
+    "typescript": "~5.3.3"
+  }
+}

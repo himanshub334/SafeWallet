@@ -1,0 +1,6 @@
+appId: com.himanshu.safewallet
+---
+- launchApp
+- assertVisible: "SafeWallet"
+- assertVisible: "Email"
+- assertVisible: "Password"
